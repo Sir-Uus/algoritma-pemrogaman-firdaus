@@ -24,6 +24,11 @@ const tasks = [
     category: "tugas_5",
     link: "https://drive.google.com/file/d/1dieDjiIkgLjScXH_LT93iWCY-FYGikS9/view?usp=sharing",
   },
+  {
+    title: "Tugas 6",
+    category: "tugas_6",
+    link: "https://drive.google.com/file/d/1dRD301HkGQl1RQ9FLZss6MyOUgfK4RPL/view?usp=drive_link",
+  },
 ];
 
 const taskGrid = document.getElementById("task-grid");
